@@ -39,4 +39,6 @@ pip install pygame
 
 -- which also worked!
 
+Here's a [screen-capture of a few rounds of Deep-echo on OSX](https://drive.google.com/file/d/1APOLWtr_d4yz_ZUZ9Cn_f6pGIkYHevM_/view?usp=sharing).
+
 
